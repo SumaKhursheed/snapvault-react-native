@@ -1,0 +1,15 @@
+# Ignore Node modules
+node_modules/
+
+# Ignore Expo files
+.expo/
+
+# Ignore build output
+dist/
+build/
+
+# Ignore environment variables
+.env
+
+# Ignore macOS system files
+.DS_Store
